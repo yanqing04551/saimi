@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600">
+  <rect width="420" height="600" fill="#bf4a2c"/>
+  <rect x="16" y="16" width="388" height="568" fill="none" stroke="#f7efdd" stroke-opacity=".35"/>
+  <circle cx="56" cy="58" r="21" fill="none" stroke="#f7efdd" stroke-width="1.6"/>
+  <text x="56" y="63" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#f7efdd">V</text>
+  <text x="372" y="54" text-anchor="end" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.6" fill="#f7efdd" opacity=".78">PLATE V / VI</text>
+  <text x="372" y="72" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#f7efdd" opacity=".78">River Boat</text>
+  <g transform="translate(0 34)"><g fill="none" stroke="#f7efdd" stroke-linecap="round">
+          <path d="M-20 330 Q80 300 170 330 T360 326 T470 332" stroke-width="5" opacity=".55"/>
+          <path d="M-20 366 Q90 336 190 366 T380 362 T470 366" stroke-width="5" opacity=".75"/>
+          <path d="M-20 404 Q100 374 210 404 T420 398 T480 402" stroke-width="5"/>
+        </g>
+        <path d="M150 322 q70 -10 140 0 l-22 30 q-48 10 -96 0 Z" fill="#f7efdd"/>
+        <path d="M220 228 L220 322 M196 322 q24 -56 24 -94 q0 38 24 94" fill="none" stroke="#f7efdd" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="110" cy="150" r="34" fill="#f1d9a8" opacity=".9"/></g>
+  <text x="42" y="516" font-family="KaiTi, STKaiti, SimSun, serif" font-size="92" font-weight="700" fill="#f7efdd" letter-spacing="6">江舟</text>
+  <text x="46" y="552" font-family="KaiTi, STKaiti, SimSun, serif" font-size="21" fill="#f7efdd" opacity=".92">小舟从此逝，江海寄余生。</text>
+  <text x="46" y="574" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#f7efdd" opacity=".7">— 苏轼《临江仙》</text>
+</svg>
