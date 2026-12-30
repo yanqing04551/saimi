@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f2e6"/><stop offset="1" stop-color="#efe5d1"/></linearGradient>
+    <clipPath id="ac"><rect x="40" y="34" width="340" height="226.7"/></clipPath>
+  </defs>
+  <rect width="420" height="600" fill="url(#pg)"/>
+  <rect x="14" y="14" width="392" height="572" fill="none" stroke="#17140f" stroke-opacity=".22"/>
+  <g clip-path="url(#ac)"><g transform="translate(40 34) scale(0.8095)">
+  <rect width="420" height="280" fill="#f3ecdd"/>
+  <ellipse cx="120" cy="190" rx="150" ry="34" fill="#8a8577" opacity="0.18"/>
+  <path d="M-10 200 Q90 90 190 200 T410 180 L410 280 L-10 280 Z" fill="#6f6a5c" opacity="0.5"/>
+  <path d="M-10 230 Q120 140 240 230 T440 215 L440 280 L-10 280 Z" fill="#4a463c" opacity="0.55"/>
+  <path d="M60 210 Q160 130 260 210" stroke="#3a362e" stroke-width="3" fill="none" opacity="0.5"/>
+  <rect y="238" width="420" height="42" fill="#f3ecdd"/>
+  
+</g></g>
+  <rect x="40" y="34" width="340" height="226.7" fill="none" stroke="#17140f" stroke-opacity=".28"/>
+  <line x1="40" y1="286" x2="380" y2="286" stroke="#17140f" stroke-opacity=".65"/>
+  <text x="40" y="352" font-family="KaiTi, STKaiti, SimSun, serif" font-size="52" font-weight="700" fill="#17140f">远山</text>
+  <text x="380" y="332" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#5f5746">Far Hills</text>
+  <text x="380" y="354" text-anchor="end" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.4" fill="#6f6857">PLATE I · 2026</text>
+  <text x="42" y="420" font-family="KaiTi, STKaiti, SimSun, serif" font-size="23" fill="#2b261d">山气日夕佳，</text>
+  <text x="42" y="456" font-family="KaiTi, STKaiti, SimSun, serif" font-size="23" fill="#2b261d">飞鸟相与还。</text>
+  <text x="42" y="512" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#6f6857">— 陶渊明《饮酒·其五》</text>
+  <g transform="translate(336 480)">
+    <rect width="44" height="44" rx="3" fill="#bf3a1b"/>
+    <rect x="3.5" y="3.5" width="37" height="37" fill="none" stroke="#f8f1e2" stroke-width="1.2" opacity=".8"/>
+    <text x="22" y="20" text-anchor="middle" font-family="KaiTi, SimSun, serif" font-size="14" font-weight="700" fill="#f8f1e2">花</text>
+    <text x="22" y="36" text-anchor="middle" font-family="KaiTi, SimSun, serif" font-size="14" font-weight="700" fill="#f8f1e2">落</text>
+  </g>
+  <text x="42" y="556" font-family="'Courier New', monospace" font-size="10.5" letter-spacing="2.2" fill="#8a816e">MENG LI HUA LUO — PRIVATE ANTHOLOGY</text>
+</svg>
