@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" fill="#f3ecdd"/>
+  <ellipse cx="120" cy="190" rx="150" ry="34" fill="#8a8577" opacity="0.18"/>
+  <path d="M-10 200 Q90 90 190 200 T410 180 L410 280 L-10 280 Z" fill="#6f6a5c" opacity="0.5"/>
+  <path d="M-10 230 Q120 140 240 230 T440 215 L440 280 L-10 280 Z" fill="#4a463c" opacity="0.55"/>
+  <path d="M60 210 Q160 130 260 210" stroke="#3a362e" stroke-width="3" fill="none" opacity="0.5"/>
+  <rect y="238" width="420" height="42" fill="#f3ecdd"/>
+  <text x="368" y="262" font-family="KaiTi,serif" font-size="20" fill="#a33327" opacity="0.85">远山</text>
+</svg>
