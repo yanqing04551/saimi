@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600">
+  <rect width="420" height="600" fill="#e3ae52"/>
+  <rect x="16" y="16" width="388" height="568" fill="none" stroke="#1c1813" stroke-opacity=".35"/>
+  <circle cx="56" cy="58" r="21" fill="none" stroke="#1c1813" stroke-width="1.6"/>
+  <text x="56" y="63" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#1c1813">I</text>
+  <text x="372" y="54" text-anchor="end" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.6" fill="#1c1813" opacity=".78">PLATE I / VI</text>
+  <text x="372" y="72" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#1c1813" opacity=".78">Far Hills</text>
+  <g transform="translate(0 34)"><circle cx="292" cy="132" r="62" fill="#bf3a1b"/>
+        <path d="M-20 330 C60 250 120 290 180 232 C230 184 280 240 340 268 C390 292 420 270 450 290 L450 420 L-20 420 Z" fill="#1c1813" opacity=".86"/>
+        <path d="M-20 376 C70 330 150 352 220 318 C290 284 350 330 450 310 L450 430 L-20 430 Z" fill="#1c1813"/>
+        <g fill="none" stroke="#1c1813" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M92 150 q10 -9 20 0 q10 -9 20 0"/><path d="M140 118 q8 -7 16 0 q8 -7 16 0"/></g></g>
+  <text x="42" y="516" font-family="KaiTi, STKaiti, SimSun, serif" font-size="92" font-weight="700" fill="#1c1813" letter-spacing="6">远山</text>
+  <text x="46" y="552" font-family="KaiTi, STKaiti, SimSun, serif" font-size="21" fill="#1c1813" opacity=".92">山气日夕佳，飞鸟相与还。</text>
+  <text x="46" y="574" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#1c1813" opacity=".7">— 陶渊明《饮酒·其五》</text>
+</svg>
