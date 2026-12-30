@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600">
+  <rect width="420" height="600" fill="#6e8ea2"/>
+  <rect x="16" y="16" width="388" height="568" fill="none" stroke="#f3ecda" stroke-opacity=".35"/>
+  <circle cx="56" cy="58" r="21" fill="none" stroke="#f3ecda" stroke-width="1.6"/>
+  <text x="56" y="63" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#f3ecda">VI</text>
+  <text x="372" y="54" text-anchor="end" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.6" fill="#f3ecda" opacity=".78">PLATE VI / VI</text>
+  <text x="372" y="72" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#f3ecda" opacity=".78">Lotus Pond</text>
+  <g transform="translate(0 34)"><g fill="none" stroke="#f3ecda" stroke-width="8" stroke-linecap="round">
+          <path d="M196 452 C192 392 202 344 214 300"/>
+          <path d="M300 452 C300 410 308 380 322 352"/>
+        </g>
+        <g fill="#f0c5b4">
+          <path d="M214 312 C176 288 166 236 196 196 C212 230 222 268 214 312 Z"/>
+          <path d="M214 312 C232 260 276 236 318 244 C296 286 258 308 214 312 Z"/>
+          <path d="M214 312 C172 314 128 300 102 264 C148 252 194 270 214 312 Z"/>
+          <path d="M214 312 C250 318 292 304 314 276 C278 260 238 272 214 312 Z" opacity=".86"/>
+          <path d="M322 364 C296 348 290 314 310 288 C322 312 328 338 322 364 Z"/>
+          <path d="M322 364 C340 332 368 318 396 324 C380 350 354 364 322 364 Z"/>
+        </g>
+        <path d="M92 430 Q210 396 330 430" fill="none" stroke="#f3ecda" stroke-width="6" stroke-linecap="round" opacity=".65"/>
+        <ellipse cx="360" cy="446" rx="56" ry="14" fill="#f3ecda" opacity=".28"/></g>
+  <text x="42" y="516" font-family="KaiTi, STKaiti, SimSun, serif" font-size="92" font-weight="700" fill="#f3ecda" letter-spacing="6">荷塘</text>
+  <text x="46" y="552" font-family="KaiTi, STKaiti, SimSun, serif" font-size="21" fill="#f3ecda" opacity=".92">出淤泥而不染，濯清涟而不妖。</text>
+  <text x="46" y="574" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#f3ecda" opacity=".7">— 周敦颐《爱莲说》</text>
+</svg>
