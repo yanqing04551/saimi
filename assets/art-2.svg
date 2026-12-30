@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" fill="#2b2f3a"/>
+  <circle cx="300" cy="90" r="52" fill="#e8e2cf"/>
+  <circle cx="300" cy="90" r="52" fill="none" stroke="#c9c3ad" stroke-width="2" opacity="0.6"/>
+  <path d="M40 250 Q120 180 180 240 T340 250" stroke="#1c1f27" stroke-width="26" fill="none"/>
+  <path d="M120 120 q30 -24 66 -18 q-30 6 -44 26" stroke="#151820" stroke-width="9" fill="none"/>
+  <path d="M150 150 q40 -10 70 6" stroke="#151820" stroke-width="7" fill="none"/>
+  <text x="52" y="70" font-family="KaiTi,serif" font-size="20" fill="#c9a86a" opacity="0.9">孤月</text>
+</svg>
