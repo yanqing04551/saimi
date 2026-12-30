@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" fill="#f3ecdd"/>
+  <ellipse cx="210" cy="220" rx="180" ry="26" fill="#8a8577" opacity="0.22"/>
+  <path d="M140 200 C130 150 150 118 180 104 C210 118 230 150 220 200 Z" fill="#7c93a8" opacity="0.85"/>
+  <path d="M170 200 C166 160 180 136 196 126 C212 138 224 162 218 200 Z" fill="#a9b9c6" opacity="0.8"/>
+  <path d="M150 130 q-16 -22 -6 -44 q18 12 22 40" stroke="#4d6b46" stroke-width="6" fill="none"/>
+  <text x="368" y="262" font-family="KaiTi,serif" font-size="20" fill="#a33327" opacity="0.85">荷塘</text>
+</svg>
