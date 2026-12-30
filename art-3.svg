@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
-  <rect width="420" height="280" fill="#f3ecdd"/>
-  <path d="M180 268 C176 190 180 120 196 60" stroke="#4d6b46" stroke-width="9" fill="none"/>
-  <path d="M250 268 C254 200 250 140 240 84" stroke="#5c7a52" stroke-width="7" fill="none"/>
-  <path d="M196 110 q40 -28 78 -22 q-42 4 -70 34" stroke="#3f5c3a" stroke-width="6" fill="none"/>
-  <path d="M250 150 q-42 -20 -74 -6 q38 -2 66 22" stroke="#3f5c3a" stroke-width="5" fill="none"/>
-  <path d="M150 200 q-34 -14 -52 -44 q30 14 44 40" stroke="#3f5c3a" stroke-width="5" fill="none"/>
-  <text x="368" y="262" font-family="KaiTi,serif" font-size="20" fill="#a33327" opacity="0.85">疏竹</text>
-</svg>
