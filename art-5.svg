@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" fill="#f3ecdd"/>
+  <path d="M-10 210 Q120 190 220 208 T440 200 L440 280 L-10 280 Z" fill="#8a8577" opacity="0.25"/>
+  <path d="M-10 234 Q140 216 260 234 T440 226 L440 280 L-10 280 Z" fill="#6f6a5c" opacity="0.28"/>
+  <path d="M150 196 q46 -6 92 0 l-14 20 q-32 6 -64 0 Z" fill="#3a362e"/>
+  <path d="M196 148 l0 46 M182 196 q14 -34 28 -46 q14 12 28 46" stroke="#3a362e" stroke-width="4" fill="none"/>
+  <circle cx="86" cy="80" r="20" fill="#e8e2cf" opacity="0.5"/>
+  <text x="368" y="262" font-family="KaiTi,serif" font-size="20" fill="#a33327" opacity="0.85">江舟</text>
+</svg>
