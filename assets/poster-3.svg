@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600">
+  <rect width="420" height="600" fill="#4e725a"/>
+  <rect x="16" y="16" width="388" height="568" fill="none" stroke="#f3ecd9" stroke-opacity=".35"/>
+  <circle cx="56" cy="58" r="21" fill="none" stroke="#f3ecd9" stroke-width="1.6"/>
+  <text x="56" y="63" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#f3ecd9">III</text>
+  <text x="372" y="54" text-anchor="end" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.6" fill="#f3ecd9" opacity=".78">PLATE III / VI</text>
+  <text x="372" y="72" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#f3ecd9" opacity=".78">Sparse Bamboo</text>
+  <g transform="translate(0 34)"><g fill="none" stroke="#f3ecd9" stroke-linecap="round">
+          <path d="M150 470 C146 360 150 250 166 128" stroke-width="14"/>
+          <path d="M262 470 C268 370 264 280 250 186" stroke-width="11"/>
+          <path d="M108 470 C106 400 110 350 120 300" stroke-width="8" opacity=".8"/>
+        </g>
+        <g fill="#f3ecd9">
+          <path d="M162 190 q66 -44 128 -34 q-66 8 -112 52 Z"/><path d="M254 246 q-68 -32 -120 -10 q62 -2 108 32 Z"/>
+          <path d="M160 300 q60 -30 110 -18 q-58 2 -100 38 Z"/><path d="M118 350 q-46 -20 -70 -60 q44 20 62 54 Z"/>
+        </g></g>
+  <text x="42" y="516" font-family="KaiTi, STKaiti, SimSun, serif" font-size="92" font-weight="700" fill="#f3ecd9" letter-spacing="6">疏竹</text>
+  <text x="46" y="552" font-family="KaiTi, STKaiti, SimSun, serif" font-size="21" fill="#f3ecd9" opacity=".92">宁可食无肉，不可居无竹。</text>
+  <text x="46" y="574" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#f3ecd9" opacity=".7">— 苏轼《于潜僧绿筠轩》</text>
+</svg>
