@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="day">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fffcf2" />
+  <meta name="description" content="梦里花落的个人小站 —— 贴纸手账 × 炫彩游戏机。有随笔、相册、玩乐室和作品集。" />
+  <title>梦里花落 | 个人网站</title>
+  <meta property="og:title" content="梦里花落 | 贴纸小站" />
+  <meta property="og:description" content="贴纸手账 × 炫彩游戏机 —— 有随笔、相册、玩乐室和作品集。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon-sami.svg" />
+  <link rel="stylesheet" href="style-sami.css?v=20261118g" />
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="bearLayer"></div>
+
+  <div class="lightbox" id="artLightbox">
+    <div class="lb-frame" id="lbFrame"></div>
+    <div class="lb-cap" id="lbCap"></div>
+    <div class="lb-hint">点击任意处关闭</div>
+  </div>
+  <div class="enter-gate" id="enterGate">
+    <div class="gate-inner">
+      <svg class="gate-cat" viewBox="0 0 210 180" aria-hidden="true">
+        <path d="M160 150 q34 -6 28 -40" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
+        <path d="M160 150 q34 -6 28 -40" fill="none" stroke="#ff9f43" stroke-width="12" stroke-linecap="round"/>
+        <g stroke="#ffffff" stroke-width="11" stroke-linejoin="round" paint-order="stroke" fill="#ff9f43">
+          <path d="M60 165 q-6 -60 18 -92 q-14 -18 -6 -34 q16 2 26 16 q22 -10 44 0 q10 -14 26 -16 q8 16 -6 34 q24 32 18 92 z"/>
+        </g>
+        <path d="M84 52 l6 14 12 -8" fill="#fff0e0" stroke="#1f1d1a" stroke-width="3"/>
+        <path d="M142 52 l-6 14 -12 -8" fill="#fff0e0" stroke="#1f1d1a" stroke-width="3"/>
+        <g stroke="#1f1d1a" stroke-width="4" stroke-linecap="round" fill="none">
+          <path d="M86 92 q8 -8 16 0"/>
+          <path d="M116 92 q8 -8 16 0"/>
+        </g>
+        <circle cx="78" cy="106" r="7" fill="#ff8fab" opacity="0.8"/>
+        <circle cx="140" cy="106" r="7" fill="#ff8fab" opacity="0.8"/>
+        <path d="M104 102 q4 6 -2 10 q6 2 10 -2" fill="none" stroke="#1f1d1a" stroke-width="3"/>
+        <rect x="58" y="118" width="100" height="8" rx="4" fill="#4d96ff" stroke="#1f1d1a" stroke-width="3"/>
+        <rect x="66" y="86" width="84" height="34" rx="4" fill="#dfe9ff" stroke="#1f1d1a" stroke-width="3" transform="rotate(-4 108 103)"/>
+        <text x="108" y="110" font-size="14" font-weight="900" text-anchor="middle" fill="#4d96ff" transform="rotate(-4 108 103)">&lt;/&gt;</text>
+      </svg>
+      <div class="gate-title"><span class="hl">梦里花落</span> 的小站</div>
+      <p class="gate-poem mono">PATCH NOTE: 贴纸手账 × 炫彩游戏机</p>
+      <button class="gate-enter" id="gateEnter">进 站 听 曲 🎵</button>
+      <a class="gate-mute" id="gateMute">静音进入</a>
+    </div>
+  </div>
+
+  <nav class="topnav">
+    <a class="nav-brand" href="#/">sami.</a>
+    <div class="nav-links">
+      <a href="#/">首页</a>
+      <a href="#/blog">随笔</a>
+      <a href="#/gallery">相册</a>
+      <a href="#/play">玩乐室</a>
+      <a href="#/portfolio">作品集</a>
+    </div>
+  </nav>
+
+  <!-- ============ 首页 ============ -->
+  <section class="page" data-route="/" data-title="首页">
+    <header class="hero-home">
+      <div class="hero-grid">
+        <div>
+          <h1 class="giant-name">你好，<br />我是 <span class="hl">梦里花落</span></h1>
+          <p class="role-line mono">学习者 · 折腾爱好者 · 云端小筑掌柜</p>
+        </div>
+        <svg class="sticker-cat" id="catSticker" viewBox="0 0 210 180" role="img" aria-label="敲代码的小猫，点点它会喵">
+          <path d="M160 150 q34 -6 28 -40" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
+          <path d="M160 150 q34 -6 28 -40" fill="none" stroke="#ff9f43" stroke-width="12" stroke-linecap="round"/>
+          <g stroke="#ffffff" stroke-width="11" stroke-linejoin="round" paint-order="stroke" fill="#ff9f43">
+            <path d="M60 165 q-6 -60 18 -92 q-14 -18 -6 -34 q16 2 26 16 q22 -10 44 0 q10 -14 26 -16 q8 16 -6 34 q24 32 18 92 z"/>
+          </g>
+          <path d="M84 52 l6 14 12 -8" fill="#fff0e0" stroke="#1f1d1a" stroke-width="3"/>
+          <path d="M142 52 l-6 14 -12 -8" fill="#fff0e0" stroke="#1f1d1a" stroke-width="3"/>
+          <g stroke="#1f1d1a" stroke-width="4" stroke-linecap="round" fill="none">
+            <path d="M86 92 q8 -8 16 0"/>
+            <path d="M116 92 q8 -8 16 0"/>
+          </g>
+          <circle cx="78" cy="106" r="7" fill="#ff8fab" opacity="0.8"/>
+          <circle cx="140" cy="106" r="7" fill="#ff8fab" opacity="0.8"/>
+          <path d="M104 102 q4 6 -2 10 q6 2 10 -2" fill="none" stroke="#1f1d1a" stroke-width="3"/>
+          <rect x="58" y="118" width="100" height="8" rx="4" fill="#4d96ff" stroke="#1f1d1a" stroke-width="3"/>
+          <rect x="66" y="86" width="84" height="34" rx="4" fill="#dfe9ff" stroke="#1f1d1a" stroke-width="3" transform="rotate(-4 108 103)"/>
+          <text x="108" y="110" font-size="14" font-weight="900" text-anchor="middle" fill="#4d96ff" transform="rotate(-4 108 103)">&lt;/&gt;</text>
+        </svg>
+      </div>
+
+        <div class="sticker-scatter">
+          <svg class="float-sticker" style="left:-6px; top:-24px; width:56px" viewBox="0 0 60 60">
+            <circle cx="30" cy="30" r="26" fill="#ffd93d" stroke="#1f1d1a" stroke-width="3"/>
+            <path d="M26 40 V22 l12 -4 v18" fill="none" stroke="#1f1d1a" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="23" cy="41" r="5" fill="#1f1d1a"/>
+            <circle cx="35" cy="37" r="5" fill="#1f1d1a"/>
+          </svg>
+          <svg class="float-sticker" style="right:-8px; bottom:10px; width:52px; animation-delay:1.2s" viewBox="0 0 60 60">
+            <rect x="6" y="14" width="48" height="30" rx="8" fill="#4d96ff" stroke="#1f1d1a" stroke-width="3"/>
+            <rect x="14" y="6" width="32" height="14" rx="4" fill="#6bcb77" stroke="#1f1d1a" stroke-width="3"/>
+            <circle cx="20" cy="29" r="4" fill="#ffd93d"/>
+            <circle cx="40" cy="29" r="4" fill="#ff5a5f"/>
+          </svg>
+          <svg class="float-sticker" style="right:24%; top:-18px; width:44px; animation-delay:2.1s" viewBox="0 0 60 60">
+            <path d="M30 6 l6.5 16.5 L55 24 l-14 12 4.5 18 -15.5 -10 -15.5 10 4.5 -18 -14 -12 18.5 -1.5 z" fill="#ff8fab" stroke="#1f1d1a" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+      <p class="intro">
+        欢迎来到我的 <span class="ink-name">贴纸手账</span>！这里什么都有：
+        <a class="u-link" href="#/blog">写点随笔</a>、
+        <a class="u-link" href="#/gallery">晒晒画片</a>、
+        <a class="u-link" href="#/play">玩玩小游戏</a>，
+        还有 <a class="u-link" href="#/portfolio">一份作品集</a>。
+        背景音乐是古筝，点右下角 ♪ 随时开关。
+      </p>
+
+      <div class="now-status mono">
+        <div class="now-title">/ NOW · 此刻状态</div>
+        <div class="now-row"><span class="now-label">此刻</span><span class="now-val" id="dateline">…</span></div>
+        <div class="now-row"><span class="now-label">正在听</span><span class="now-val" id="nowTrack"><span class="dot"></span>加载中…</span></div>
+        <div class="now-row"><span class="now-label">站龄</span><span class="now-val" id="nowAge">…</span></div>
+        <div class="now-row"><span class="now-label">你已停留</span><span class="now-val" id="nowStay">0 秒</span></div>
+      </div>
+    </header>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>⭐ 欢迎光临</span><span>🌸 随笔</span><span>🎨 相册</span><span>🎮 玩乐室</span><span>🎵 古筝循环中</span><span>✨ 今日也要开心</span>
+        <span>⭐ 欢迎光临</span><span>🌸 随笔</span><span>🎨 相册</span><span>🎮 玩乐室</span><span>🎵 古筝循环中</span><span>✨ 今日也要开心</span>
+      </div>
+    </div>
+
+    <main>
+      <section class="card tilt-l" id="about">
+        <h2 class="sec-title">关于我 · 分屏看</h2>
+        <p class="muted" style="margin-top:0">左右拖动小圆钮，看看我的两幅面孔 ——</p>
+        <div class="split" id="aboutSplit" style="--split: 50%">
+          <div class="split-panel split-left">
+            <div class="split-emoji">🌸</div>
+            <div class="split-caption">诗意模式</div>
+            <p style="font-size:13.5px">「夜来风雨声，<br />花落知多少。」</p>
+          </div>
+          <div class="split-clip" style="clip-path: inset(0 0 0 50%)">
+            <div class="split-panel split-right">
+              <div class="split-emoji">💻</div>
+              <div class="split-caption" style="color:#d4f0ff">代码模式</div>
+              <pre class="split-code">while (alive) {
+  eat(); sleep();
+  code(); dream();
+}</pre>
+            </div>
+          </div>
+          <div class="split-handle" aria-hidden="true"></div>
+        </div>
+        <p class="muted">
+          白天写代码，晚上写句子。这座小站就是我的一张贴纸册——
+          每一页都贴着一点心事，一点点进步，还有偶尔掉落的花瓣。
+        </p>
+      </section>
+
+      <section class="card tilt-r" id="skills">
+        <h2 class="sec-title">修炼徽章</h2>
+        <div class="badge-cloud">
+          <span class="badge">🐍 Python</span>
+          <span class="badge">🐧 Linux</span>
+          <span class="badge">🌐 前端</span>
+          <span class="badge">☁️ 云服务器</span>
+          <span class="badge">🎨 涂鸦</span>
+          <span class="badge">📖 折腾</span>
+          <span class="badge">🎵 古筝Listeners</span>
+          <span class="badge">持 续 更 新 …</span>
+        </div>
+        <p class="muted">悬停可以摇一摇。正在修炼中，见谅见谅。</p>
+      </section>
+
+      <section class="card" id="today-poem">
+        <h2 class="sec-title">今日诗词</h2>
+        <div class="poem-day">
+          <p class="pd-content" id="pdContent">…</p>
+          <p class="pd-meta mono" id="pdMeta"></p>
+        </div>
+      </section>
+
+      <section class="card tilt-l" id="versions">
+        <h2 class="sec-title">版本存档</h2>
+        <p class="muted" style="margin-top:0">灵感来自 <a class="u-link" href="https://lynnandtonic.com" target="_blank" rel="noopener">Lynn Fisher</a> 的「每年重做一次」仪式 —— 点击页脚的「时间旅行」可以回看旧版介绍。</p>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-ver mono">v.II · 2026.11.18</div>
+            <div class="tl-body">
+              <h4>贴纸手账 · 炫彩游戏机</h4>
+              <p>大改版！贴纸卡片、架子鼓、接花瓣小游戏、分屏滑块、星光点击……灵感来自 jhey / joshwcomeau / rleonardi / bruno-simon 等前辈。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-ver mono" style="--accent-v: var(--coral)">v.I · 2026.11.17</div>
+            <div class="tl-body">
+              <h4>水墨国风</h4>
+              <p>宣纸底、竖排题字、朱砂印、花瓣飘落、古筝循环——第一版，一夜建成的云端小筑。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot tl-dot-empty"></div>
+            <div class="tl-ver mono">v.?</div>
+            <div class="tl-body">
+              <h4>下一版</h4>
+              <p>也许是 3D 的，也许又换一种心情。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card tilt-r" id="contact">
+        <h2 class="sec-title">笔墨往来</h2>
+        <p class="muted" style="margin-top:0">想找我聊天？这些灯都亮着——</p>
+        <div class="contact-row">
+          <a class="u-link" href="mailto:example@example.com">📮 邮箱</a>
+          <a class="u-link" href="#">🌿 GitHub</a>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- ============ 随笔 ============ -->
+  <section class="page" data-route="/blog" data-title="随笔" hidden>
+    <header class="page-hero">
+      <h1>📝 随笔</h1>
+      <p class="page-sub">把日子写成短笺，装订成册</p>
+    </header>
+    <div class="marquee m-pink" aria-hidden="true"><div class="marquee-track"><span>📖 卷册一</span><span>✍️ 卷册二</span><span>🌙 卷册三</span><span>🌸 陆续添页</span><span>📖 卷册一</span><span>✍️ 卷册二</span><span>🌙 卷册三</span><span>🌸 陆续添页</span></div></div>
+    <main class="wide">
+      <section class="card tilt-l">
+        <div class="post-list" id="postList">
+          <p class="msg-empty">笔墨研墨中……</p>
+        </div>
+        <p class="blog-note">🌱 每写一篇便添一页；点开标题可展卷细读。</p>
+      </section>
+    </main>
+  </section>
+
+  <!-- ============ 相册 ============ -->
+  <section class="page" data-route="/gallery" data-title="相册" hidden>
+    <header class="page-hero">
+      <h1>🎨 相册</h1>
+      <p class="page-sub">拍立得墙 · 用胶带贴上去的那种</p>
+    </header>
+    <main class="wide">
+      <section class="card">
+        <div class="gallery-grid">
+          <figure class="art-card"><span class="tape"></span>
+            <img src="art-1.svg" alt="远山" loading="lazy" />
+            <figcaption class="art-caption"><div class="art-name">远山</div><div class="art-note">层峦不语，自成高低</div></figcaption>
+          </figure>
+          <figure class="art-card"><span class="tape"></span>
+            <img src="art-2.svg" alt="孤月" loading="lazy" />
+            <figcaption class="art-caption"><div class="art-name">孤月</div><div class="art-note">夜半无人时，最亮的是心事</div></figcaption>
+          </figure>
+          <figure class="art-card"><span class="tape"></span>
+            <img src="art-3.svg" alt="疏竹" loading="lazy" />
+            <figcaption class="art-caption"><div class="art-name">疏竹</div><div class="art-note">风来不折，雪压不弯</div></figcaption>
+          </figure>
+          <figure class="art-card"><span class="tape"></span>
+            <img src="art-4.svg" alt="寒梅" loading="lazy" />
+            <figcaption class="art-caption"><div class="art-name">寒梅</div><div class="art-note">偏在最冷处开花</div></figcaption>
+          </figure>
+          <figure class="art-card"><span class="tape"></span>
+            <img src="art-5.svg" alt="江舟" loading="lazy" />
+            <figcaption class="art-caption"><div class="art-name">江舟</div><div class="art-note">水不急，人自慢</div></figcaption>
+          </figure>
+          <figure class="art-card"><span class="tape"></span>
+            <img src="art-6.svg" alt="荷塘" loading="lazy" />
+            <figcaption class="art-caption"><div class="art-name">荷塘</div><div class="art-note">一池碧色，半卷风声</div></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">🌱 画作是手绘 SVG 示例，之后会换成真实照片与作品。</p>
+      </section>
+    </main>
+  </section>
+
+  <!-- ============ 玩乐室 ============ -->
+  <section class="page" data-route="/play" data-title="玩乐室" hidden>
+    <header class="page-hero">
+      <h1>🎮 玩乐室</h1>
+      <p class="page-sub">两个小玩具，随手就玩</p>
+    </header>
+    <div class="marquee m-blue" aria-hidden="true"><div class="marquee-track"><span>🥁 架子鼓</span><span>🌸 接花瓣</span><span>🏆 挑战最佳纪录</span><span>🎮 键盘 QWER 开敲</span><span>🥁 架子鼓</span><span>🌸 接花瓣</span><span>🏆 挑战最佳纪录</span><span>🎮 键盘 QWER 开敲</span></div></div>
+    <main class="wide">
+      <section class="card tilt-l">
+        <h2 class="sec-title">桌面架子鼓</h2>
+        <p class="muted" style="margin-top:0">键盘 <b>Q / W / E / A</b> 开敲，或者直接点鼓面。灵感来自 <a class="u-link" href="https://www.joshwcomeau.com" target="_blank" rel="noopener">Josh Comeau</a>。</p>
+        <div class="drum-grid">
+          <button class="drum-btn d-kick" data-drum="kick"><span class="key">Q</span><span class="emoji">🦶</span>底鼓</button>
+          <button class="drum-btn d-snare" data-drum="snare"><span class="key">W</span><span class="emoji">🥁</span>军鼓</button>
+          <button class="drum-btn d-hihat" data-drum="hihat"><span class="key">E</span><span class="emoji">🎩</span>踩镲</button>
+          <button class="drum-btn d-clap" data-drum="clap"><span class="key">A</span><span class="emoji">👏</span>拍手</button>
+        </div>
+        <p class="drum-note">🔊 建议开点音量，鼓声是现场用 WebAudio 合成的。</p>
+      </section>
+      <section class="card tilt-r">
+        <h2 class="sec-title">接花瓣</h2>
+        <p class="muted" style="margin-top:0">花瓣落下用小篮子接住，避开灰色的小石子。用 ← → 或手指拖动。</p>
+        <div class="game-wrap">
+          <canvas id="gameCanvas" width="340" height="440"></canvas>
+          <div class="game-hud">
+            <span id="gameScore">得分 0</span>
+            <span id="gameLives">生命 3</span>
+            <span id="gameBest">最佳 0</span>
+          </div>
+          <p class="muted" id="gameMsg">准备好了就点开始！</p>
+          <button class="game-btn" id="gameStart">开 始 游 戏</button>
+        </div>
+      </section>
+      <section class="card">
+        <h2 class="sec-title">小熊贴纸机</h2>
+        <p class="muted" style="margin-top:0">
+          🐻 <b>13 只原版小熊</b>，全息贴纸效果复刻自 <a class="u-link" href="https://jhey.dev" target="_blank" rel="noopener">jhey.dev</a> 的 holo-sticker
+          （WebGL 渲染：折叠掀起的卷边、彩虹镭射镀层、跟着鼠标走的光泽）。
+          拖动四处贴；双击收起；键盘按 <b>Enter</b> 掀起，<b>方向键</b>移动，<b>Q / E</b> 旋转，再按 Enter 贴回。
+          小熊素材 © Jhey Tompkins，仅个人非商用。
+        </p>
+        <div class="contact-row" style="margin-top:12px">
+          <button class="game-btn" id="bearAdd" style="background:var(--orange)">🐻 再贴一只小熊</button>
+          <button class="game-btn" id="bearReset" style="background:var(--ink-soft)">🧹 收走全部小熊</button>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- ============ 作品集 ============ -->
+  <section class="page" data-route="/portfolio" data-title="作品集" hidden>
+    <header class="page-hero">
+      <h1>🧰 作品集</h1>
+      <p class="page-sub">拙作小集 · 一件一件慢慢做</p>
+    </header>
+    <div class="marquee m-green" aria-hidden="true"><div class="marquee-track"><span>🧰 作品一</span><span>🌐 作品二</span><span>🛡️ 作品三</span><span>🎨 作品四</span><span>✨ 持续更新</span><span>🧰 作品一</span><span>🌐 作品二</span><span>🛡️ 作品三</span><span>🎨 作品四</span><span>✨ 持续更新</span></div></div>
+    <main class="wide">
+      <section class="card tilt-l">
+        <div class="proj-grid">
+          <article class="proj p-coral">
+            <h3>梦里花落 · 个人网站</h3>
+            <p>你现在看到的贴纸小站：SPA 单页应用，翻页不断音，自带小游戏和星光点击。</p>
+            <span class="proj-tag">HTML · CSS · Canvas · WebAudio</span>
+          </article>
+          <article class="proj p-blue">
+            <h3>云端小筑 API</h3>
+            <p>访客统计的轻量后端，Flask 加 SQLite，内存占用不过三十兆。</p>
+            <span class="proj-tag">Flask · SQLite · systemd</span>
+          </article>
+          <article class="proj p-green">
+            <h3>服务器加固手册</h3>
+            <p>从裸机到城墙：SSH 只认密钥、自动安全更新、每日备份、十分钟一巡检。</p>
+            <span class="proj-tag">Ubuntu · Nginx · 运维</span>
+          </article>
+          <article class="proj p-purple">
+            <h3>水墨设计手稿</h3>
+            <p>上一版国风设计的全套手稿：宣纸底、朱砂印、竖排题字，都留在版本存档里。</p>
+            <span class="proj-tag">设计 · SVG · 排版</span>
+          </article>
+          <article class="proj p-orange proj-empty">
+            <h3>待写的博客后台</h3>
+            <p>想让随笔拥有真正的后台，提笔就能发布。</p>
+          </article>
+          <article class="proj p-pink proj-empty">
+            <h3>下一个作品</h3>
+            <p>留白，待提笔。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <footer class="footer">
+    <p class="hitokoto" id="hitokoto">「此心安处是吾乡」</p>
+    <p class="uptime" id="uptime">🎪 本站已开张 …</p>
+    <p class="staytime" id="staytime">你已在小站停留 0 分 0 秒</p>
+    <label class="fake-check">
+      <input type="checkbox" id="fakeCheckbox" />
+      我是机器人（请勿勾选）
+    </label>
+    <p class="staytime" style="margin-top:14px">
+      <a class="u-link" href="#/" onclick="setTimeout(function(){var el=document.getElementById('versions');if(el)el.scrollIntoView({behavior:'smooth'});},80)" style="font-size:12.5px">⏪ 时间旅行：回看版本存档</a>
+    </p>
+    <p class="copyright">© 2026 梦里花落 · 设计灵感来自 jhey / joshwcomeau / rleonardi / bruno-simon 等前辈</p>
+  </footer>
+
+  <button class="theme-toggle" id="themeToggle" aria-label="切换日夜主题" title="换个时辰（日/夜主题）">🌙</button>
+  <button class="track-btn" id="trackBtn" aria-label="切换曲目" title="换一首曲子">⇄</button>
+  <button class="music-btn" id="musicBtn" aria-label="背景音乐开关" title="背景音乐">
+    <span class="music-note">♪</span>
+  </button>
+  <button class="back-top" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+  <audio id="bgm" loop preload="none"></audio>
+
+  <script>
+    /* ---------- 相册灯箱 ---------- */
+    (function () {
+      "use strict";
+      var lb = document.getElementById("artLightbox");
+      var frame = document.getElementById("lbFrame");
+      var cap = document.getElementById("lbCap");
+      if (!lb || !frame) return;
+      document.querySelectorAll(".art-card").forEach(function (cardEl) {
+        cardEl.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var art = cardEl.querySelector("svg, img");
+          var name = cardEl.querySelector(".art-name");
+          frame.innerHTML = "";
+          if (art) frame.appendChild(art.cloneNode(true));
+          cap.textContent = (name ? name.textContent : "") + " · " + (cardEl.querySelector(".art-note") || { textContent: "" }).textContent;
+          lb.classList.add("show");
+        });
+      });
+      lb.addEventListener("click", function () {
+        lb.classList.remove("show");
+      });
+    })();
+  </script>
+  <script>
+    /* ---------- 猫咪彩蛋：点它会喵 ---------- */
+    (function () {
+      "use strict";
+      var cat = document.getElementById("catSticker");
+      if (!cat) return;
+      cat.style.cursor = "pointer";
+      var meowed = false;
+      cat.addEventListener("click", function (e) {
+        e.stopPropagation();
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) {
+            var c = new AC();
+            var o = c.createOscillator();
+            var g = c.createGain();
+            o.type = "sawtooth";
+            o.frequency.setValueAtTime(520, c.currentTime);
+            o.frequency.exponentialRampToValueAtTime(310, c.currentTime + 0.18);
+            o.frequency.exponentialRampToValueAtTime(430, c.currentTime + 0.34);
+            g.gain.setValueAtTime(0.18, c.currentTime);
+            g.gain.exponentialRampToValueAtTime(0.001, c.currentTime + 0.4);
+            o.connect(g).connect(c.destination);
+            o.start(c.currentTime); o.stop(c.currentTime + 0.42);
+          }
+        } catch (err) {}
+        cat.style.animation = "none";
+        void cat.offsetWidth;
+        cat.style.animation = "cat-bob 0.5s ease 2";
+        var lines = ["喵～ 🐱", "喵喵！别戳啦", "喵呜……在写代码呢", "喵？？再戳要挠你了"];
+        var line = lines[(Math.random() * lines.length) | 0];
+        if (window.__unlockAchievement) window.__unlockAchievement(line);
+        if (!meowed) {
+          meowed = true;
+          setTimeout(function () {
+            if (window.__unlockAchievement) window.__unlockAchievement("🏆 成就解锁：撸猫新手（第一次戳猫）");
+          }, 2700);
+        }
+      });
+    })();
+  </script>
+  <script src="holo-bears.js?v=20261118l"></script>
+  <script src="common-sami.js?v=20261118f"></script>
+  <script>
+    /* ---------- 随笔（SPA 版） ---------- */
+    (function () {
+      "use strict";
+      var list = document.getElementById("postList");
+      if (!list) return;
+      fetch("posts.json")
+        .then(function (r) { return r.json(); })
+        .then(function (d) { render(d.posts || []); })
+        .catch(function () {
+          list.innerHTML = "";
+          var p = document.createElement("p");
+          p.className = "msg-empty";
+          p.textContent = "随笔册暂时取不到，稍后再来看看。";
+          list.appendChild(p);
+        });
+
+      function render(posts) {
+        list.innerHTML = "";
+        posts.forEach(function (post) {
+          var item = document.createElement("article");
+          item.className = "post-item";
+          var head = document.createElement("div");
+          head.className = "post-head";
+          var title = document.createElement("h3");
+          title.className = "post-title";
+          title.textContent = post.title;
+          title.addEventListener("click", function () { item.classList.toggle("open"); });
+          var date = document.createElement("span");
+          date.className = "post-date";
+          date.textContent = post.date;
+          head.appendChild(title);
+          head.appendChild(date);
+          item.appendChild(head);
+          var excerpt = document.createElement("p");
+          excerpt.className = "post-excerpt";
+          excerpt.textContent = post.excerpt;
+          item.appendChild(excerpt);
+          var toggle = document.createElement("span");
+          toggle.className = "post-toggle";
+          toggle.textContent = "展卷 ▾";
+          toggle.addEventListener("click", function () {
+            item.classList.toggle("open");
+            toggle.textContent = item.classList.contains("open") ? "合卷 ▴" : "展卷 ▾";
+          });
+          item.appendChild(toggle);
+          var body = document.createElement("div");
+          body.className = "post-body";
+          (post.body || []).forEach(function (para) {
+            var p = document.createElement("p");
+            p.textContent = para;
+            body.appendChild(p);
+          });
+          item.appendChild(body);
+          list.appendChild(item);
+        });
+      }
+    })();
+
+    /* ---------- 彩蛋：假复选框 ---------- */
+    (function () {
+      var box = document.getElementById("fakeCheckbox");
+      if (!box) return;
+      box.addEventListener("change", function () {
+        if (box.checked) {
+          setTimeout(function () {
+            box.checked = false;
+            if (window.__unlockAchievement) window.__unlockAchievement("🤖 机器人是不该会打勾的哦");
+          }, 350);
+        }
+      });
+    })();
+
+    /* ---------- Now 区块填充 ---------- */
+    (function () {
+      function fillAge() {
+        var el = document.getElementById("nowAge");
+        if (!el) return;
+        var BIRTH = new Date("2026-11-17T00:00:00+08:00").getTime();
+        var d = Math.max(1, Math.floor((Date.now() - BIRTH) / 86400000) + 1);
+        el.textContent = "开张第 " + d + " 天";
+      }
+      fillAge();
+      setInterval(fillAge, 60000);
+      var stay = document.getElementById("nowStay");
+      if (stay) {
+        var start = Date.now();
+        setInterval(function () {
+          var sec = Math.floor((Date.now() - start) / 1000);
+          stay.textContent = sec < 60 ? sec + " 秒" : Math.floor(sec / 60) + " 分 " + (sec % 60) + " 秒";
+        }, 1000);
+      }
+    })();
+  </script>
+</body>
+</html>
